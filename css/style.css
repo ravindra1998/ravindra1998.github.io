@@ -286,6 +286,7 @@ contact{background:#ffffff;border:1px solid #e3e8ee;border-radius:var(--radius);
 .chart details summary{cursor:pointer;color:#1f6fd6;font-weight:600}
 .chart details .article-table{margin-top:10px}
 
+.article p.callout-def{font-size:1.05rem;color:#22303c;background:#f4f7fb;border:1px solid #e3e8ee;border-radius:12px;padding:14px 18px}
 .callout{border-left:4px solid #1f6fd6;background:#eef4fd;border-radius:0 12px 12px 0;padding:14px 18px;margin:8px 0 24px}
 .callout p{margin:0!important;color:#22303c!important}
 .article ol{margin:0 0 18px 22px;color:#3a4651}
